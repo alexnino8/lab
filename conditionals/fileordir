@@ -1,0 +1,17 @@
+#!/bin/bash
+
+# Description: determine if a given file is a file or directory. 
+#
+# Provide guidance to the user
+if [[ -z "${1}" || "${1}" == "--help" ]]; then
+	echo "Usage: ${0} <filename>" 
+	exit 1
+fi
+
+if [[ -f "${1}" ]]; then 
+	echo "It's a file"
+elif [[ -d "${1}" ]]; then 
+	echo "It's a directory"
+else
+	echo "Not found: ${1}"
+fi 
