@@ -1,0 +1,23 @@
+#!/bin/bash
+
+# Description: take a fruit as a parameter and return the color if the fruit is registered.
+
+[[ ! "$1" ]] && echo "No argument (fruit) was provided" && exit 1
+
+case "$1" in 
+	apple)
+		echo "Red"
+		;;
+	banana)
+		echo "Yellow"
+		;;
+	avocado)
+		echo "Green"
+		;;
+	*)
+		echo "Not found"
+		exit 1
+		;;
+esac
+
+

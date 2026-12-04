@@ -1,0 +1,6 @@
+#!/bin/bash
+
+# Description: check if the server needs to be rebooted
+
+[[ -f /var/run/reboot-required ]] && echo "Reboot required" || echo "No reboot required"
+
